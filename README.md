@@ -56,7 +56,11 @@
 ### Step 11:
   Stop
 # Program:
+<img width="1920" height="1020" alt="exp 2(1)" src="https://github.com/user-attachments/assets/3cd06df6-895d-4bb2-9018-23270c0f20f3" />
+
 # Output:
+<img width="1920" height="1020" alt="exp 2(1)" src="https://github.com/user-attachments/assets/a302f1fc-c8f1-44b7-9720-b8e58c6e95eb" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -88,7 +92,11 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
+<img width="1920" height="1020" alt="exp2(2)" src="https://github.com/user-attachments/assets/607a03d3-7ebe-41ed-a5a7-c94b43b13e56" />
+
 # Output:
+<img width="1920" height="1020" alt="exp2(2)" src="https://github.com/user-attachments/assets/01e924e7-3965-4c63-b30d-aa13d5d2bfb0" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -131,7 +139,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
 # Program:
+<img width="1920" height="1020" alt="exp2 (3)" src="https://github.com/user-attachments/assets/a19b7d5d-73b5-4695-bc96-cf9fa3f87f35" />
+
 # Output:
+<img width="1920" height="1020" alt="exp2 (3)" src="https://github.com/user-attachments/assets/17a24623-0c26-4cc5-8f48-8ff43282f66c" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -179,7 +191,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+<img width="1920" height="1020" alt="exp2(4)" src="https://github.com/user-attachments/assets/96681267-8294-4868-8516-e86dc37187ed" />
+
 # Output:
+<img width="1920" height="1020" alt="exp2(4)" src="https://github.com/user-attachments/assets/264c3460-eadb-48da-890d-bb58b5486f99" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -232,6 +248,13 @@ Thus, the program was implemented and executed successfully, and the required ou
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+  # program:
+  <img width="1920" height="1020" alt="exp2(5)" src="https://github.com/user-attachments/assets/bafbef9c-334c-4621-a6be-08add55c35dc" />
+  # output:
+  <img width="1920" height="1020" alt="exp2(5)" src="https://github.com/user-attachments/assets/65bc01b4-d5aa-46b0-9f46-bd862ac4efec" />
+
+
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
+  
 
